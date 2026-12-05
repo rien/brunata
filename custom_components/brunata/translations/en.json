@@ -1,0 +1,48 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Log in with your Brunata Online account.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Brunata Online refused the stored login. Enter your credentials again.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid authentication",
+      "cannot_connect": "Failed to connect"
+    },
+    "abort": {
+      "already_configured": "Account is already configured",
+      "reauth_successful": "Re-authentication was successful",
+      "unique_id_mismatch": "These credentials belong to a different Brunata account."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "cold_water": {
+        "name": "Cold water"
+      },
+      "hot_water": {
+        "name": "Hot water"
+      },
+      "heating_energy": {
+        "name": "Heating energy"
+      },
+      "heating_volume": {
+        "name": "Heating water volume"
+      },
+      "meter": {
+        "name": "Meter {meter_no} {allocation}"
+      }
+    }
+  }
+}

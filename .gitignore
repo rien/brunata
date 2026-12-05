@@ -1,0 +1,6 @@
+inspiration/
+scripts/out/
+dev/config/*
+!dev/config/configuration.yaml
+__pycache__/
+.venv/

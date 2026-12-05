@@ -1,0 +1,11 @@
+services:
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:stable
+    container_name: brunata-dev-ha
+    ports:
+      - "8123:8123"
+    environment:
+      TZ: Europe/Brussels
+    volumes:
+      - ./config:/config
+      - ../custom_components/brunata:/config/custom_components/brunata:ro
